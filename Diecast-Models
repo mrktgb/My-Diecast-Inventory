@@ -375,15 +375,16 @@ C-GTSN  374  Airbus  330-200  W  AirTransat  GJ  Canada
 B-58301  375  Airbus  330-900neo  W  Starlux  PX  Taiwan
 B-20AL	376	Boeing	787-9	Hainan Airlines  PX China
 B-???	377	Airbus	A330-300	Hong Kong Airlines  ?? Hong Kong
-PS-LAA	SKIP (377)	Boeing	787-9	W	LATAM	PX	Brazil
-378 -(AirAisa Philippines A320)
+RP-C3510	378	Airbus	350-1000	W	Philippine Airlines	GJ	Philippines	Inflight Model
+
+
 379-(AirAsia Indonesia A320)
 380-(Mandarin Airlines B737-800)
 381-(Juneyao Airlines A321neo )
 382-(Cebu Pacific A339 Dreamer RP-C3915)
 383-(El AL Airlines B777-200ER)
 384-(Air New Zealand A320ceo ZK-OAB)
-
+386 -(AirAisa Philippines A320)
 
 
 Backburner
@@ -412,3 +413,6 @@ B787-9 Air India
 A350-900 Emirates
 B777-9 Emirates
 A350-900 Aircalin
+
+Decommissioned
+PS-LAA	SKIP (XXX)	Boeing	787-9	W	LATAM	PX	Brazil 23/12/2026
