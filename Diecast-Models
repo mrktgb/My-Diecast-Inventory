@@ -42,7 +42,7 @@ CS-MAG	41	Airbus	321-200	N	Air Macau	DW	Macau
 B-HYS	42	Airbus	320-200	N	Dragonair	DW	Hong Kong	
 B-16808	43	Boeing	737-800	N	China Airlines	GJ	Taiwan	
 NONE	44	Airbus	380-800	W	Singapore Airlines	DW	Singapore	
-A6-EDA	45	Airbus	380-800	W	Emirates	DW	UAE	
+A6-EDA	45	Airbus	380-800	W	Emirates	GJ	UAE	
 B-KXG	46	Boeing	737-800	N	Hong Kong Express	PX	Hong Kong	
 NONE	47	Airbus	340-200	W	Philippine Airlines	DW	Philippines	
 F-OHPM	48	Airbus	340-300	W	Philippine Airlines	GJ	Philippines	
@@ -82,7 +82,7 @@ RP-C4107	81	Airbus	320-200	N	Cebu Pacific	GJ	Philippines
 EI-CVN	new_82	Boeing	737-400	N	Philippine Airlines	MM	Philippines	60th Year Anniversary decal
 RP-C3501	83	Airbus	350-900	W	Philippine Airlines	GJ	Philippines	
 RP-C8783	84	Airbus	330-300	W	Philippine Airlines	GJ	Philippines	
-ZK-OKO	85	Boeing	777-300ER	W	Air New Zealand	JC	New Zealand	Snaug 
+ZK-OKO	new_85	Boeing	777-300ER	W	Air New Zealand	JC	New Zealand	Snaug 
 ZK-OKR	86	Boeing	777-300ER	W	Air New Zealand	AP	New Zealand	
 ZK-NZD	87	Boeing	787-9	W	Air New Zealand	PX	New Zealand	
 RP-C9930	88	Airbus	321neo	N	Philippine Airlines	PX	Philippines	
